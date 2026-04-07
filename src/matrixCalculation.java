@@ -52,7 +52,7 @@ public class matrixCalculation {
                 }
             }
             // Print result
-            System.out.println("\nResult (A + B):");
+            System.out.println("Result (A + B):");
             for (int i = 0; i < r; i++) {
                 for (int j = 0; j < c; j++) {
                     System.out.print(result[i][j] + " ");
@@ -103,7 +103,7 @@ public class matrixCalculation {
             double[][] result = new double[c][r];
             for (int i = 0; i < r; i++) {
                 for (int j = 0; j < c; j++) {
-                    result[j][i] = A[i][j];
+                    result[i][j] = A[i][j] / B[i][j];
                 }
             }
             System.out.println("Transpose of A:");
