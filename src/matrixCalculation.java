@@ -39,7 +39,7 @@ public class matrixCalculation {
         System.out.println("1 - Addition");
         System.out.println("2 - Subtraction");
         System.out.println("3 - Multiplication");
-        System.out.println("4 - Transpose");
+        System.out.println("4 - Divide");
         System.out.print("Enter choice: ");
         int choice = input.nextInt();
 
@@ -99,7 +99,7 @@ public class matrixCalculation {
             }
         }
         else if (choice == 4) {
-            // Transpose of Matrix A
+            // Divide of Matrix A
             double[][] result = new double[c][r];
             for (int i = 0; i < r; i++) {
                 for (int j = 0; j < c; j++) {
