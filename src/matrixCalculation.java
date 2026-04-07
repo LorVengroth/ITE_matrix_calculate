@@ -34,7 +34,7 @@ public class matrixCalculation {
             }
         }
 
-        // Menu
+
         System.out.println("Choose operation:");
         System.out.println("1 - Addition");
         System.out.println("2 - Subtraction");
@@ -68,7 +68,7 @@ public class matrixCalculation {
                     result[i][j] = A[i][j] - B[i][j];
                 }
             }
-            System.out.println("\nResult (A - B):");
+            System.out.println("Result (A - B):");
             for (int i = 0; i < r; i++) {
                 for (int j = 0; j < c; j++) {
                     System.out.print(result[i][j] + " ");
@@ -89,7 +89,7 @@ public class matrixCalculation {
                         }
                     }
                 }
-                System.out.println("\nResult (A x B):");
+                System.out.println("Result (A x B):");
                 for (int i = 0; i < r; i++) {
                     for (int j = 0; j < r; j++) {
                         System.out.print(result[i][j] + " ");
@@ -106,7 +106,7 @@ public class matrixCalculation {
                     result[j][i] = A[i][j];
                 }
             }
-            System.out.println("\nTranspose of A:");
+            System.out.println("Transpose of A:");
             for (int i = 0; i < c; i++) {
                 for (int j = 0; j < r; j++) {
                     System.out.print(result[i][j] + " ");
@@ -121,3 +121,6 @@ public class matrixCalculation {
         input.close();
     }
 }
+
+
+
